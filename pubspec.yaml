@@ -1,0 +1,18 @@
+name: flutter_network_inspector
+description: Local Flutter/Dart network inspector with a Chrome-like web UI.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0-290.4.beta
+
+dependencies:
+  async: ^2.13.0
+  dio: ^5.9.2
+  http: ^1.6.0
+  stream_channel: ^2.1.4
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.3
